@@ -3,9 +3,9 @@
   <td>{{ user().id }}</td>
   <td>{{ user().firstName }}</td>
   <td>{{ user().lastName }}</td>
-  <td>{{ user().nationalCode }}</td>
-  <td>{{ user().birthDate }}</td>
-  <td>{{ user().salary }}</td>
+  <td>{{ user().nationalCode | nationalCodePipe}}</td>
+  <td>{{ user().birthDate | date}}</td>
+  <td>{{ user().salary | currency}}</td>
   <td>{{ user().bonus }}</td>
   <td>{{ user().email }}</td>
   <td>{{ user().phone }}</td>

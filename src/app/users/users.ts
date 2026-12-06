@@ -16,6 +16,6 @@ export class UsersComponent {
   allUsers = this.userService.allUsers;
 
   innerClick() {
-    console.log('hi from the main component');
+    console.log('hi from the users component');
   }
 }
