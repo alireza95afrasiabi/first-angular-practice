@@ -1,0 +1,30 @@
+
+<div class="table-container">
+  <table class="users-table">
+
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>First Name</th>
+        <th>Last Name</th>
+        <th>National Code</th>
+        <th>Birth Date</th>
+        <th>Salary</th>
+        <th>Bonus</th>
+        <th>Email</th>
+        <th>Phone</th>
+        <th>Gender</th>
+        <th>Department</th>
+        <th>Role</th>
+        <th>Status</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      @for (user of allUsers(); track user.id) {
+        <app-user [user]="user" />
+      }
+    </tbody>
+
+  </table>
+</div>

@@ -1,0 +1,8 @@
+:host {
+  display: contents;
+}
+td{
+  padding: 10px;
+  border-right: 1px solid #dddd;
+  border-top: 1px solid #dddd;
+}
